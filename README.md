@@ -15,6 +15,34 @@
 
 `Zotero本地划词翻译`插件是基于本地部署开源模型而开发的插件，可实现Zotero阅读器的划词本地翻译功能，无需联网，翻译质量高，完全免费。在安装该插件之前，可先了解以下内容。 
 
+## 更新日志
+
+【2027.01.01】Local Translation现已全新升级为Local Translation Pro (1.2.10)并已适配 Zotero 11.0.1。主要新增以下内容：
+
+- 重新设计了插件图标，看起来更美观。
+<p align="center">
+  <img src="docs/icon3.png" width="160" alt=""><br>
+  <sub>Local Translation Pro 图标</sub>
+</p>
+
+* 新增音标功能，当选取单个词汇时会显示音标。
+<p align="center">
+  <img src="docs/word_translate.png" width="660" alt=""><br>
+  <sub>新增单个词汇显示音标功能</sub>
+</p>
+
+<p align="center">
+  <img src="docs/sentence_translate.png" width="660" alt=""><br>
+  <sub>整句/整段翻译</sub>
+</p>
+
+- 新增模型库，如果已安装PaperDuet，在初次安装插件时会自动识别PaperDuet已部署的翻译模型，无需设置，可直接使用；如果未安装PaperDuet，则可以在模型库按需下载模型，便可使用模型进行翻译。此外，可以自由在PaperDuet模型和模型库已下载模型间切换。
+
+<p align="center">
+  <img src="docs/model_setting.png" width="660" alt=""><br>
+  <sub>模型库/模型切换功能</sub>
+</p>
+
 ## PaperDuet是什么？
 
 **PaperDuet**是一款由[**KalenHwei**](https://github.com/KalenHwei)开发的能保留格式的轻量级论文镜像AI翻译器，集成了6款开源AI翻译模型，可以按需下载并在本地进行部署，文献的翻译过程都在本地进行，无须担心隐私泄露等问题。同时，该软件也提供了在线API接入功能，用户可按需选择。该翻译器无需注册，安装即用。PaperDuet的作者不断增加新功能中，强烈建议大家安装。

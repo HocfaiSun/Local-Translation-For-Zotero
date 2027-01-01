@@ -4,8 +4,8 @@
 
 <p align="center">
     <sub>
-        <b href="README.md">简体中文</b> &middot;
-        <a href="README.zh-traditional.md">繁體中文</a> 
+        <a href="README.md">簡體中文</a> &middot;
+        <b href="README.zh-traditional.md">繁體中文</b> 
     </sub>
 </p>
 
@@ -14,6 +14,34 @@
 </p>
 
 `Zotero本地劃詞翻譯`插件是基於本地部署開源模型而開發的插件，可實現Zotero閱讀器的劃詞本地翻譯功能，無需聯網，翻譯品質高，完全免費。在安裝該插件之前，可先了解以下內容。 
+
+## 更新日誌
+
+【2027.01.01】Local Translation現已全新升級為Local Translation Pro (1.2.10)並已適配 Zotero 11.0.1。主要新增以下內容：
+
+- 重新設計了插件圖標，看起來更美觀。
+<p align="center">
+  <img src="docs/icon3.png" width="160" alt=""><br>
+  <sub>Local Translation Pro 圖標</sub>
+</p>
+
+* 新增音標功能，當選取單個詞彙時會顯示音標。
+<p align="center">
+  <img src="docs/word_translate.png" width="660" alt=""><br>
+  <sub>新增單個詞彙顯示音標功能</sub>
+</p>
+
+<p align="center">
+  <img src="docs/sentence_translate.png" width="660" alt=""><br>
+  <sub>整句/整段翻譯</sub>
+</p>
+
+- 新增模型庫，如果已安裝PaperDuet，在初次安裝插件時會自動識別PaperDuet已部署的翻譯模型，無需設定，可直接使用；如果未安裝PaperDuet，則可以在模型庫按需下載模型，便可使用模型進行翻譯。此外，可以自由在PaperDuet模型和模型庫已下載模型間切換。
+
+<p align="center">
+  <img src="docs/model_setting.png" width="660" alt=""><br>
+  <sub>模型庫/模型切換功能</sub>
+</p>
 
 ## PaperDuet是什麼？
 
